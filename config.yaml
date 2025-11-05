@@ -1,0 +1,26 @@
+
+baseURL: "https://basvandrongelen.com/"
+languageCode: "en-us"
+title: "The Coding Architect"
+theme: "PaperMod"
+
+params:
+  author: "Bas van Drongelen"
+  description: "Software Architecture, Systems Thinking, and Practical Engineering Insights."
+  displayFullLangName: true
+  defaultTheme: auto
+  showReadingTime: true
+  showShareButtons: true
+  showPostNavLinks: true
+  showCodeCopyButtons: true
+
+menu:
+  main:
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 1
+    - identifier: posts
+      name: Blog
+      url: /posts/
+      weight: 2
